@@ -1,0 +1,29 @@
+#!/bin/sh
+
+
+MODNAME=hid-ite8291r3
+MODVER=0.0
+
+set -e
+
+case "$1" in
+    remove|upgrade|deconfigure)
+      if [  "`dkms status -m $MODNAME`" ]; then
+         dkms remove -m $MODNAME -v $MODVER --all
+      fi
+    ;;
+
+    failed-upgrade)
+    ;;
+
+    *)
+        echo "prerm called with unknown argument \`$1'" >&2
+        exit 1
+    ;;
+esac
+
+#DEBHELPER#
+
+exit 0
+
+

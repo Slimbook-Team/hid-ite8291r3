@@ -1,0 +1,13 @@
+Source: hid-ite8291r3
+Section: misc
+Priority: optional
+Maintainer: Slimbook <dev@slimbook.es>
+Build-Depends: debhelper-compat (=13)
+Standards-Version: 4.6.0
+Homepage: https://github.com/Slimbook-Team/hid-ite8291r3
+
+Package: hid-ite8291r3-dkms
+Architecture: amd64
+Depends: dkms (>= 1.95), ${misc:Depends}
+Description: HID ite8291r3 dkms driver
+ HID ite8291r3 dkms LED driver
