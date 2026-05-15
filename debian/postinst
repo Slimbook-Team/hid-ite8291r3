@@ -4,7 +4,6 @@ set -e
 
 MODNAME=hid-ite8291r3
 MODVER=0.0
-RULES=/etc/udev/rules.d/99-ite8291.rules
 
 case "$1" in
 	configure)
@@ -12,9 +11,6 @@ case "$1" in
 		dkms build $MODNAME/$MODVER
 		dkms install $MODNAME/$MODVER
 
-		if [ ! -f $RULES ]; then
-			#echo '"ACTION=="add", SUBSYSTEM=="leds", DEVPATH=="*:kbd_backlight", TEST=="color", ATTR{color}="ffffff"' > $RULES
-		fi
 	;;
 
 	abort-upgrade|abort-remove|abort-deconfigure)
