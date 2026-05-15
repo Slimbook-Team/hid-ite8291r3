@@ -3,7 +3,7 @@
 
 # Uncomment this to turn on verbose mode.
 export DH_VERBOSE=1
-DESTDIR = debian/hid-ite8291r3-dkms/usr/src/hid-ite8291r3/0.0
+DESTDIR = debian/hid-ite8291r3-dkms/usr/src/hid-ite8291r3-0.0
 
 %:
 	dh $@
