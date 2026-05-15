@@ -13,7 +13,7 @@ case "$1" in
 		dkms install $MODNAME/$MODVER
 
 		if [ ! -f $RULES ]; then
-			echo '"ACTION=="add", SUBSYSTEM=="leds", DEVPATH=="*:kbd_backlight", TEST=="color", ATTR{color}="ffffff"' > $RULES
+			#echo '"ACTION=="add", SUBSYSTEM=="leds", DEVPATH=="*:kbd_backlight", TEST=="color", ATTR{color}="ffffff"' > $RULES
 		fi
 	;;
 
