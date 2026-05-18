@@ -1,0 +1,3 @@
+*.c /usr/src/hid-ite8291r3-0.0/
+dkms.conf /usr/src/hid-ite8291r3-0.0/
+Makefile /usr/src/hid-ite8291r3-0.0/
