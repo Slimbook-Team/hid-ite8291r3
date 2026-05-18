@@ -1,3 +1,9 @@
+hid-ite8291r3 (0.2025.6.27+slimbook5) noble; urgency=medium
+
+  * Overhauled packaging
+
+ -- Slimbook <dev@slimbook.es>  Mon, 18 May 2026 11:48:56 +0200
+
 hid-ite8291r3 (0.2025.6.27+slimbook4) noble; urgency=medium
 
   * Based on slimbook commit:f11c4ac48e341f7d8122dd9495780639aae07e8c
