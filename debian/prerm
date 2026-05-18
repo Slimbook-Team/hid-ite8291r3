@@ -1,15 +1,14 @@
 #!/bin/sh
 
-
-MODNAME=hid-ite8291r3
-MODVER=0.0
+NAME=hid-ite8291r3
+VERSION=0.0
 
 set -e
 
 case "$1" in
     remove|upgrade|deconfigure)
-      if [  "`dkms status -m $MODNAME`" ]; then
-         dkms remove -m $MODNAME -v $MODVER --all
+      if [  "`dkms status -m $NAME`" ]; then
+         dkms remove -m $NAME -v $VERSION --all
       fi
     ;;
 

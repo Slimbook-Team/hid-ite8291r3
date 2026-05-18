@@ -1,24 +1,15 @@
 #!/usr/bin/make -f
-# -*- makefile -*-
 
-# Uncomment this to turn on verbose mode.
-export DH_VERBOSE=1
-DESTDIR = debian/hid-ite8291r3-dkms/usr/src/hid-ite8291r3-0.0
+PKGDIR=debian/tmp
 
 %:
 	dh $@
 
-override_dh_auto_configure:
-	# do nothing
+override_dh_auto_clean:
+	#dummy
 
 override_dh_auto_build:
-	# do nothing
+	#dummy
 
 override_dh_auto_install:
-	mkdir -p $(DESTDIR)
-	cp Makefile $(DESTDIR)/
-	cp dkms.conf $(DESTDIR)/
-	cp *.c $(DESTDIR)/
-
-override_dh_auto_clean:
-	rm -rf debian/hid-ite8291r3-dkms
+	#dummy
