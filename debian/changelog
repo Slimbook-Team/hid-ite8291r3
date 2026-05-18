@@ -1,3 +1,9 @@
+hid-ite8291r3 (0.2025.6.27+slimbook5) resolute; urgency=medium
+
+  * Overhauled package
+
+ -- Slimbook <dev@slimbook.es>  Mon, 18 May 2026 14:28:15 +0200
+
 hid-ite8291r3 (0.2025.6.27+slimbook4) resolute; urgency=medium
 
   * Based on slimbook commit:f11c4ac48e341f7d8122dd9495780639aae07e8c
